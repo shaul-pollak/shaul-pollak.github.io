@@ -68,7 +68,8 @@ Master student
 ]($image.siteAsset('pics/Andjela.jpeg').size(250,0))
 
 []($section.id('margarita'))
-[**Margarita Sopilnyak**
+[
+**Margarita Sopilnyak** \
 Master student
 ]($image.siteAsset('pics/margarita.jpg').size(250,0))
 
