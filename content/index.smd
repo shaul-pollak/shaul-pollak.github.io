@@ -3,13 +3,20 @@
 .date = .date("2026-08-31"),
 .layout = "index.shtml",
 .draft = false,
---- 
+---
+
+
+# [The (Science) Master and Margarita]($section.id('2026-12-23'))
+
+Traveling through the aeons, while escaping the clutches of Pontius Pilate, Azazello, and Behemoth, [Margarita]($link.attrs('canonical-name').url('https://en.wikipedia.org/wiki/The_Master_and_Margarita')) joins us for her Master.
+
+[Rita]($text.attrs('canonical-name')) will try to disentangle the sorcery of _Variovorax_. Welcome!
 
 # [Andjela joins the lab]($section.id('2026-11-17'))
 
 We are very happy!!!!!!
 
-Andjela will work on quantifying the effect of microbial interactions on plant biomass degradation.
+[Andjela]($text.attrs('canonical-name')) will work on quantifying the effect of microbial interactions on plant biomass degradation.
 
 # [Paper published in *Nature*]($section.id('2026-08-26'))
 
@@ -51,9 +58,9 @@ Grilli]($link.attrs('canonical-name').url('https://jacopogrilli.github.io/'))'s 
 picocyanobacteria](https://journals.asm.org/doi/10.1128/msystems.00769-26)
 
 Shaul's last(?) paper from his time at [Penny
-Chisholm]($link.attrs('canonical-name').url('https://chisholmlab.mit.edu/'))'s 
-lab. Allison found that _Prochlorococcus_ only recovered from phage infection 
-if heterotrophs were around, but not if it grew in monoculture. 
+Chisholm]($link.attrs('canonical-name').url('https://chisholmlab.mit.edu/'))'s
+lab. Allison found that _Prochlorococcus_ only recovered from phage infection
+if heterotrophs were around, but not if it grew in monoculture.
 
 The twist: after regrowth _Prochlorococcus_ was resistant to the phage - so far
 so good - BUT! This was, to the best we could tell, not due to genetic changes.

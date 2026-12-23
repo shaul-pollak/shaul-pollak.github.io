@@ -3,7 +3,7 @@
 .date = .date("2026-06-21T00:00:00"),
 .layout = "team.shtml",
 .draft = false,
---- 
+---
 
 []($section.id('shaul'))
 [
@@ -67,6 +67,11 @@ Master student
 Master student
 ]($image.siteAsset('pics/Andjela.jpeg').size(250,0))
 
+[]($section.id('margarita'))
+[**Margarita Sopilnyak**
+Master student
+]($image.siteAsset('pics/margarita.jpg').size(250,0))
+
 </-- ------------------- alumni ------------------- -->
 
 []($section.id('alumni'))
@@ -74,4 +79,3 @@ Master student
 Samira Konicek - Intern \
 Marco Sing - Bioinformatics masters student \
 Gerhard Gruber - Bioinformatics masters student
-
